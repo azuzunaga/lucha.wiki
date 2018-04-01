@@ -1,9 +1,10 @@
 # Schema Information
 ## users
-column name     |
-----------------|
-username        |
-password_digest |
-session_token   |
-first_name      |
-last_name       |
+column name     | data type |
+----------------|-----------|
+id              | integer   |
+username        | string    |
+password_digest | string    |
+session_token   | string    |
+first_name      | string    |
+last_name       | string    |
