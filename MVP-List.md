@@ -1,31 +1,31 @@
-- [ ] New account creation, login, and guest/demo login
-- [ ] A production README (NB: check out the sample production README -- you'll write this later)
-- [ ] Hosting on Heroku
-- [ ] Creating Routes
+1. [ ] New account creation, login, and guest/demo login
+2. [ ] A production README (NB: check out the sample production README -- you'll write this later)
+3. [ ] Hosting on Heroku
+4. [ ] Creating Routes
   - [ ] Adequate styling
   - [ ] Smooth, bug-free navigation
   - [ ] Adequate and appropriate seeds to demonstrate the feature
-- [ ] Saving Workouts
+5. [ ] Saving Workouts
   - [ ] Adequate styling
   - [ ] Smooth, bug-free navigation
   - [ ] Adequate and appropriate seeds to demonstrate the feature
-- [ ] Workout Feed
+6. [ ] Workout Feed
   - [ ] Adequate styling
   - [ ] Smooth, bug-free navigation
   - [ ] Adequate and appropriate seeds to demonstrate the feature
-- [ ] Workout Stats/Totals
+7. [ ] Workout Stats/Totals
   - [ ] Adequate styling
   - [ ] Smooth, bug-free navigation
   - [ ] Adequate and appropriate seeds to demonstrate the feature
-- [ ] _Bonus: Friends_
+8. [ ] _Bonus: Friends_
   - [ ] Adequate styling
   - [ ] Smooth, bug-free navigation
   - [ ] Adequate and appropriate seeds to demonstrate the feature
-- [ ] _Bonus: Workout Comments_
+9. [ ] _Bonus: Workout Comments_
   - [ ] Adequate styling
   - [ ] Smooth, bug-free navigation
   - [ ] Adequate and appropriate seeds to demonstrate the feature
-- [ ] _Bonus: Social Feed_
+10. [ ] _Bonus: Social Feed_
   - [ ] Adequate styling
   - [ ] Smooth, bug-free navigation
   - [ ] Adequate and appropriate seeds to demonstrate the feature
