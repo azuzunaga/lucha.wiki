@@ -14,6 +14,4 @@ column name | data type | details                                           |
 ------------|-----------|---------------------------------------------------|
 id          | integer   | not null, primary key                             |
 title       | string    | not null                                          |
-stat_id     | integer   | not null, foreign key (references stats), indexed |
 user_id     | integer   | not null, foreign key (references users), indexed |
-route_id    | integer   | foreign key (references routes)                   |
