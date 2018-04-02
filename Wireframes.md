@@ -1,4 +1,4 @@
 # Lucha Wireframes
 
 ## Splash Page
-![](/Users/az/aa/fullstack_project/wireframes/01 - Splash Page.png)
+![](https://drive.google.com/open?id=1JSMP0PTvD27ujP4NhW5fWH6GyJ1eej2k)
