@@ -58,7 +58,24 @@
         img_url: "http://fastest_man_alive.jpg",
         followers: 32,
         following: 12,
+      },
+    },
+    comments: {
+      45: {
+        id: 45,
+        body: "Great run!",
+        author_id: 34,
       }
+      87: {
+        id: 87,
+        body: "I can't believe you climbed all those hills!!!",
+        author_id: 43,
+      },
+      22: {
+        id: 22,
+        body: "Glad to see you back in the water",
+        author_id: 88,
+      },
     },
     stats: {
       67: {
