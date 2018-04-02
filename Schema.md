@@ -67,15 +67,15 @@ route_id    | integer   | foreign key (references routes), indexed, unique  |
 activity_id | integer   | foreign key (references activities), indexed      |
 
 ## statistics
-column name    | data type  | details                                       |
----------------|------------|-----------------------------------------------|
-id             | integer    | not null, primary key                         |
-activity_id    | integer    | foreign key (references activities), indexed  |
-route_id       | integer    | foreign key (references routes), indexed      |
-duration       | time       |                                               |
-start_datetime | timestampz |                                               |
-distance       | numeric    | not null                                      |
-elevation      | numeric    | not null                                      |
-pace           | numeric    |                                               |
-avg_speed      | numeric    |                                               |
-units          | string     | not null                                      |
+column name    | data type  | details                                              |
+---------------|------------|------------------------------------------------------|
+id             | integer    | not null, primary key                                |
+activity_id    | integer    | foreign key (references activities), indexed, unique |
+route_id       | integer    | foreign key (references routes), indexed, unique     |
+duration       | time       |                                                      |
+start_datetime | timestampz |                                                      |
+distance       | numeric    | not null                                             |
+elevation      | numeric    | not null                                             |
+pace           | numeric    |                                                      |
+avg_speed      | numeric    |                                                      |
+units          | string     | not null                                             |
