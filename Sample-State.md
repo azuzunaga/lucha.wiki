@@ -1,5 +1,5 @@
 ## Lucha Sample State
-```
+```js
 {
   entities: {
     activities: {
