@@ -69,13 +69,13 @@
 
 ![My Routes Page](https://raw.githubusercontent.com/azuzunaga/lucha/master/app/assets/images/wireframes/10%20-%20My%20Routes%20Page.png)
 
-## New Workout
+## New Activity
 + ActivityFormContainer
   + ActivityForm
 + RouteFormContainer
   + RouteForm  
 
-![New Workout Form](https://raw.githubusercontent.com/azuzunaga/lucha/master/app/assets/images/wireframes/11%20-%20New%20Workout.png)
+![New Activity Form](https://raw.githubusercontent.com/azuzunaga/lucha/master/app/assets/images/wireframes/11%20-%20New%20Workout.png)
 
 ## New Route
 + Map  
@@ -85,5 +85,5 @@
 ## New Route Form
 + NewRouteFormContainer
   + NewRouteForm  
-  
+
 ![New Route Form](https://raw.githubusercontent.com/azuzunaga/lucha/master/app/assets/images/wireframes/13%20-%20New%20Route%20-%20Creation%20Save.png)
