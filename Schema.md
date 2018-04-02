@@ -46,3 +46,12 @@ column name | data type | details                                           |
 id          | integer   | not null, primary key                             |
 follower_id | integer   | not null, foreign key (references users), indexed |
 followee_id | integer   | not null, foreign key (references users), indexed |
+
+## waypoints
+column name | data type | details                                            |
+------------|-----------|----------------------------------------------------|
+id          | integer   | not null, primary key                              |
+lat         | string    | not null                                           |
+long        | string    | not null                                           |
+sequence    | integer   | not null                                           |
+route_id    | integer   | not null, foreign key (references routes), indexed |
