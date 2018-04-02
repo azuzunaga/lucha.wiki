@@ -15,3 +15,12 @@ column name | data type | details                                           |
 id          | integer   | not null, primary key                             |
 title       | string    | not null                                          |
 user_id     | integer   | not null, foreign key (references users), indexed |
+
+
+## routes
+column name | data type | details                                           |
+------------|-----------|---------------------------------------------------|
+id          | integer   | not null, primary key                             |
+name        | string    | not null                                          |
+description | text      | not null                                          |
+author_id   | integer   | not null, foreign key (references users), indexed |
