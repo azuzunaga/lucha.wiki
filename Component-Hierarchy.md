@@ -16,3 +16,9 @@
 ## Sign Up Form
 + SignUpFormContainer
  + SignUpForm
+
+## Right Sidebar
++ UserDetailsContainer
+  + UserDetails
++ UserStatsContainer
+  + UserStats
