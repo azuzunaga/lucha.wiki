@@ -26,9 +26,16 @@ description | text      | not null                                          |
 author_id   | integer   | not null, foreign key (references users), indexed |
 
 ## comments
+column name  | data type | details                                                |
+-------------|-----------|--------------------------------------------------------|
+id           | integer   | not null, primary key                                  |
+body         | text      | not null                                               |
+commenter_id | integer   | not null, foreign key (references users), indexed      |
+activity_id  | integer   | not null, foreign key (references activities), indexed |
+
+## likes
 column name | data type | details                                                |
 ------------|-----------|--------------------------------------------------------|
 id          | integer   | not null, primary key                                  |
-body        | text      | not null                                               |
-user_id     | integer   | not null, foreign key (references users), indexed      |
+liker_id    | integer   | not null, foreign key (references users), indexed      |
 activity_id | integer   | not null, foreign key (references activities), indexed |
