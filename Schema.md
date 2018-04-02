@@ -39,3 +39,10 @@ column name | data type | details                                               
 id          | integer   | not null, primary key                                  |
 liker_id    | integer   | not null, foreign key (references users), indexed      |
 activity_id | integer   | not null, foreign key (references activities), indexed |
+
+## follows
+column name | data type | details                                           |
+------------|-----------|---------------------------------------------------|
+id          | integer   | not null, primary key                             |
+follower_id | integer   | not null, foreign key (references users), indexed |
+followee_id | integer   | not null, foreign key (references users), indexed |
