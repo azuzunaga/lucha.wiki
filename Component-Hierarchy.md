@@ -22,10 +22,16 @@
 ## Right Sidebar
 + SocialContainer
   + Social
-+ Footer 
++ Footer
 
 # Left Sidebar
 + UserDetailsContainer
   + UserDetails
 + UserStatsContainer
   + UserStats
+
+# My Activities
++ ActivitiesContainer
+  + Activities
+    + ActivityItemContainer
+     + ActivityItem
