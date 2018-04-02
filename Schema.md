@@ -55,3 +55,12 @@ lat         | string    | not null                                           |
 long        | string    | not null                                           |
 sequence    | integer   | not null                                           |
 route_id    | integer   | not null, foreign key (references routes), indexed |
+
+## images
+column name | data type | details                                           |
+------------|-----------|---------------------------------------------------|
+id          | integer   | not null, primary key                             |
+url         | string    | not null                                          |
+user_id     | integer   | foreign key (references users), indexed, unique   |
+route_id    | integer   | foreign key (references routes), indexed, unique  |
+activity_id | integer   | foreign key (references activities), indexed      |
