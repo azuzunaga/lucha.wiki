@@ -4,7 +4,9 @@
 + App
   + Header
   + Main (all other components are rendered inside here)
-  + Footer
+  + Footer \*
+
+\* Footer is placed in different locations depending on the page view. On the main page it is located on the right sidebar, and on all other pages it is located at the bottom of the page.
 
 # Splash Page
 + WelcomeForm
@@ -18,6 +20,11 @@
  + SignUpForm
 
 ## Right Sidebar
++ SocialContainer
+  + Social
++ Footer 
+
+# Left Sidebar
 + UserDetailsContainer
   + UserDetails
 + UserStatsContainer
