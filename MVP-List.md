@@ -1,10 +1,31 @@
-- [ ] Adequate styling
-- [ ] Smooth, bug-free navigation
-- [ ] Seeded with info to demonstrate this feature
-- [ ] Creating Routes  
-- [ ] Saving Workouts  
-- [ ] Workout Feed  
-- [ ] Workout Stats/Totals  
-- [ ] _Bonus: Friends_  
-- [ ] _Bonus: Workout Comments_  
-- [ ] _Bonus: Social Feed_  
+- [ ] New account creation, login, and guest/demo login
+- [ ] A production README (NB: check out the sample production README -- you'll write this later)
+- [ ] Hosting on Heroku
+- [ ] Creating Routes
+  - [ ] Adequate styling
+  - [ ] Smooth, bug-free navigation
+  - [ ] Adequate and appropriate seeds to demonstrate the feature
+- [ ] Saving Workouts
+  - [ ] Adequate styling
+  - [ ] Smooth, bug-free navigation
+  - [ ] Adequate and appropriate seeds to demonstrate the feature
+- [ ] Workout Feed
+  - [ ] Adequate styling
+  - [ ] Smooth, bug-free navigation
+  - [ ] Adequate and appropriate seeds to demonstrate the feature
+- [ ] Workout Stats/Totals
+  - [ ] Adequate styling
+  - [ ] Smooth, bug-free navigation
+  - [ ] Adequate and appropriate seeds to demonstrate the feature
+- [ ] _Bonus: Friends_
+  - [ ] Adequate styling
+  - [ ] Smooth, bug-free navigation
+  - [ ] Adequate and appropriate seeds to demonstrate the feature
+- [ ] _Bonus: Workout Comments_
+  - [ ] Adequate styling
+  - [ ] Smooth, bug-free navigation
+  - [ ] Adequate and appropriate seeds to demonstrate the feature
+- [ ] _Bonus: Social Feed_
+  - [ ] Adequate styling
+  - [ ] Smooth, bug-free navigation
+  - [ ] Adequate and appropriate seeds to demonstrate the feature
