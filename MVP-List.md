@@ -1,1 +1,7 @@
-Welcome to the lucha wiki!
+- [ ] Creating Routes  
+- [ ] Saving Workouts  
+- [ ] Workout Feed  
+- [ ] Workout Stats/Totals  
+- [ ] _Bonus: Friends_  
+- [ ] _Bonus: Workout Comments_  
+- [ ] _Bonus: Social Feed_  
