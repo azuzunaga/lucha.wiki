@@ -1,3 +1,6 @@
+- [ ] Adequate styling
+- [ ] Smooth, bug-free navigation
+- [ ] Seeded with info to demonstrate this feature
 - [ ] Creating Routes  
 - [ ] Saving Workouts  
 - [ ] Workout Feed  
