@@ -1,0 +1,14 @@
+## Postgresql
+* On unique columns that allow null values:  
+  [postgresql documentation](https://www.postgresql.org/docs/9.0/static/sql-createtable.html)  
+  > `UNIQUE` (column constraint)  
+  > `UNIQUE ( **column_name** [, ... ] )` (table constraint)  
+  > The UNIQUE constraint specifies that a group of one or more columns of a table can contain only unique values. 
+  The behavior of the unique table constraint is the same as that for column constraints, with the additional 
+  capability to span multiple columns.
+  >
+  > **For the purpose of a unique constraint, null values are not considered equal.**
+  >
+  > Each unique table constraint must name a set of columns that is different from the set of columns named by any 
+  other unique or primary key constraint defined for the table. (Otherwise it would just be the same constraint 
+  listed twice.)
