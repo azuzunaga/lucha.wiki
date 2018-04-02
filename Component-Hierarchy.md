@@ -24,14 +24,40 @@
   + Social
 + Footer
 
-# Left Sidebar
+## Left Sidebar
 + UserDetailsContainer
   + UserDetails
 + UserStatsContainer
   + UserStats
 
-# My Activities
+## My Activities
 + ActivitiesContainer
   + Activities
     + ActivityItemContainer
      + ActivityItem
+
+## NavBar - Hover on user
++ UserMenu
+
+## NavBar - Hover on "add"
++ AddMenu
+
+## My Routes
++ MyRoutes
+ + RoutesContainer
+   + RoutesComponent
+     + RouteItemContainer
+       + RouteItem
+
+## New Workout
++ ActivityFormContainer
+  + ActivityForm
++ RouteFormContainer
+  + RouteForm
+
+## New Route
++ Map
+
+## New Route Form
++ NewRouteFormContainer
+  + NewRouteForm
