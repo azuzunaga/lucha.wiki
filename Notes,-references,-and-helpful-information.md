@@ -12,3 +12,10 @@
   > Each unique table constraint must name a set of columns that is different from the set of columns named by any 
   other unique or primary key constraint defined for the table. (Otherwise it would just be the same constraint 
   listed twice.)
+
+## Google Maps API
+* Reference links:
+  * [Simple click event](https://developers.google.com/maps/documentation/javascript/examples/event-simple)
+  * [create endpoint on click and calculate route from origin](https://developers.google.com/maps/documentation/javascript/examples/event-poi)
+  * [Waypoints in directions](https://developers.google.com/maps/documentation/javascript/examples/directions-waypoints)
+  * [DirectionsRenderer options](https://developers.google.com/maps/documentation/javascript/reference/3/#DirectionsRendererOptions)
