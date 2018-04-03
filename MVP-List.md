@@ -12,7 +12,6 @@
 5. - [ ] Saving Activities
       - [ ] Users can save activities using only a form
       - [ ] Users can save activities using a previously defined route
-      - [ ] Users can save a activities by creating a new route
       - [ ] Adequate styling
       - [ ] Smooth, bug-free navigation
       - [ ] Adequate and appropriate seeds to demonstrate the feature
@@ -42,8 +41,12 @@
       - [ ] Smooth, bug-free navigation
       - [ ] Adequate and appropriate seeds to demonstrate the feature
 11. - [ ] _Bonus: Miscellaneous_
+      - [ ] _Saving Activities_
+          - [ ] Users can save an activity by creating a new route
+          - [ ] User can upload images
       - [ ] _Activity Feed_
-          - [ ] Activity card shows map and images
+          - [ ] Activity card shows actual activity map
+          - [ ] Activity card shows user uploaded images
       - [ ] _Activity Stats Totals_
           - [ ] Displays activity type
           - [ ] User card displays total stats per activity type
