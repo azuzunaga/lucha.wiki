@@ -70,12 +70,10 @@ column name    | data type  | details                                           
 ---------------|------------|------------------------------------------------------|
 id             | integer    | not null, primary key                                |
 activity_id    | integer    | foreign key (references activities), indexed, unique |
-route_id       | integer    | foreign key (references routes), indexed, unique     |
+route_id       | integer    | foreign key (references routes), indexed             |
 duration       | time       |                                                      |
 start_datetime | timestampz |                                                      |
 distance       | numeric    | not null                                             |
 elevation      | numeric    | not null                                             |
-pace           | numeric    |                                                      |
-avg_speed      | numeric    |                                                      |
 units          | string     | not null                                             |
 type           | string     | not null                                             |
