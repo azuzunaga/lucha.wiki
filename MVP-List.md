@@ -1,7 +1,7 @@
 1. - [ ] New account creation, login, and guest/demo login
-      - Users can sign up, sign in, log out
-      - Users can use a demo login to try the site
-      - Users can only access sign up / log in page when logged out
+      - [ ] Users can sign up, sign in, log out
+      - [ ] Users can use a demo login to try the site
+      - [ ] Users can only access sign up / log in page when logged out
 2. - [ ] A production README (NB: check out the sample production README -- you'll write this later)
 3. - [ ] Hosting on Heroku
 4. - [ ] Creating Routes
