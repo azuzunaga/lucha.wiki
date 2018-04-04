@@ -1,9 +1,9 @@
-1. - [ ] New account creation, login, and guest/demo login
-      - [ ] Users can sign up, sign in, log out
+1. - [x] New account creation, login, and guest/demo login
+      - [x] Users can sign up, sign in, log out
       - [ ] Users can use a demo login to try the site
-      - [ ] Users can only access sign up / log in page when logged out
+      - [x] Users can only access sign up / log in page when logged out
 2. - [ ] A production README (NB: check out the sample production README -- you'll write this later)
-3. - [ ] Hosting on Heroku
+3. - [x] Hosting on Heroku
 4. - [ ] Creating Routes
       - [ ] Users can create routes with multiple waypoints
       - [ ] Adequate styling
