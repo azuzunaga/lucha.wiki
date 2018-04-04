@@ -19,3 +19,5 @@
   * [create endpoint on click and calculate route from origin](https://developers.google.com/maps/documentation/javascript/examples/event-poi)
   * [Waypoints in directions](https://developers.google.com/maps/documentation/javascript/examples/directions-waypoints)
   * [DirectionsRenderer options](https://developers.google.com/maps/documentation/javascript/reference/3/#DirectionsRendererOptions)
+
+## HTML
