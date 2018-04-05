@@ -27,3 +27,4 @@
 * [Seeding data from multiple files](https://medium.com/@ethanryan/split-your-rails-seeds-file-into-separate-files-in-different-folders-3c57be765818)
 
 ## CSS / Sass
+* [Sass live reload](https://shift.infinite.red/how-to-set-up-sass-live-reloading-in-rails-using-style-injection-366f979564bc)
