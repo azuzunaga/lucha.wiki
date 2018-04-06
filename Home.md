@@ -2,7 +2,7 @@ Welcome to the lucha wiki!
 
 # Lucha Proposal
 
-[Lucha Heroku]() (placeholder link)
+[Lucha Heroku]() (https://lucha-app.herokuapp.com/#/login)
 
 + [MVP List](mvp-list)
 + [Schema](schema)
