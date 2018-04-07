@@ -19,6 +19,7 @@
   * [create endpoint on click and calculate route from origin](https://developers.google.com/maps/documentation/javascript/examples/event-poi)
   * [Waypoints in directions](https://developers.google.com/maps/documentation/javascript/examples/directions-waypoints)
   * [DirectionsRenderer options](https://developers.google.com/maps/documentation/javascript/reference/3/#DirectionsRendererOptions)
+  * [Setting the map type](https://developers.google.com/maps/documentation/javascript/maptypes#BasicMapTypes)
 
 ## HTML
 * [Placeholder text on input fields](https://stackoverflow.com/questions/1626107/text-in-html-field-to-disappear-when-clicked)
