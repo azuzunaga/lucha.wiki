@@ -23,6 +23,7 @@
 
 ## HTML
 * [Placeholder text on input fields](https://stackoverflow.com/questions/1626107/text-in-html-field-to-disappear-when-clicked)
+* [Using calcs in CSS](https://stackoverflow.com/questions/11225912/make-div-height-occupy-parent-remaining-height)
 
 ## Rails
 * [Seeding data from multiple files](https://medium.com/@ethanryan/split-your-rails-seeds-file-into-separate-files-in-different-folders-3c57be765818)
