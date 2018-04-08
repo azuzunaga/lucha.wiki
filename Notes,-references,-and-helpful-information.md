@@ -22,6 +22,7 @@
   * [Setting the map type](https://developers.google.com/maps/documentation/javascript/maptypes#BasicMapTypes)
   * [Searching for addresses](https://developers.google.com/maps/documentation/javascript/geocoding)
   * [Marker offsets](https://stackoverflow.com/questions/39830700/google-map-marker-offset)
+  * [Export map as a static image](https://developers.google.com/maps/documentation/static-maps/)
 
 ## HTML
 * [Placeholder text on input fields](https://stackoverflow.com/questions/1626107/text-in-html-field-to-disappear-when-clicked)
