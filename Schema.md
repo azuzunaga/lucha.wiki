@@ -24,6 +24,11 @@ id          | integer   | not null, primary key                             |
 name        | string    | not null                                          |
 description | text      | not null                                          |
 author_id   | integer   | not null, foreign key (references users), indexed |
+polyline    | text      | not null (enconded polyline from google)          |
+image_url   | text      | not null (maps static api url)                    |
+distance    | real      | not null (in miles, two decimal digits)           |
+elevation   | integer   | not null (in feet, no decimals)                   |
+duration    | integer   | not null (in seconds)                             |
 
 ## comments
 column name  | data type | details                                                |
