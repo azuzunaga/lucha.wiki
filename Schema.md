@@ -29,6 +29,7 @@ image_url   | text      | not null (maps static api url)                    |
 distance    | real      | not null (in miles, two decimal digits)           |
 elevation   | integer   | not null (in feet, no decimals)                   |
 duration    | integer   | not null (in seconds)                             |
+type        | string    | not null (in seconds)                             |
 
 ## comments
 column name  | data type | details                                                |
