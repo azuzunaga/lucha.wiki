@@ -1,3 +1,18 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 # Schema Information
 ## users
 column name     | data type | details                   |
@@ -17,8 +32,8 @@ title          | string     | not null                                          
 user_id        | integer    | not null, foreign key (references users), indexed |
 polyline       | text       | not null (enconded polyline from google)          |
 big_image_url  | text       | not null (maps static api url)                    |
-distance       | real       | not null (in miles, two decimal digits)           |
-elevation      | integer    | not null (in feet, no decimals)                   |
+distance       | float      | not null (in miles, two decimal digits)           |
+elevation      | float      | not null (in feet, no decimals)                   |
 duration       | integer    | not null (in seconds)                             |
 sport          | string     | not null (in seconds)                             |
 start_datetime | timestampz | not null
@@ -33,8 +48,8 @@ author_id     | integer   | not null, foreign key (references users), indexed |
 polyline      | text      | not null (enconded polyline from google)          |
 image_url     | text      | not null (maps static api url)                    |
 big_image_url | text      | not null (maps static api url)                    |
-distance      | real      | not null (in miles, two decimal digits)           |
-elevation     | integer   | not null (in feet, no decimals)                   |
+distance      | float     | not null (in miles, two decimal digits)           |
+elevation     | float     | not null (in feet, no decimals)                   |
 duration      | integer   | not null (in seconds)                             |
 sport         | string    | not null (in seconds)                             |
 
